@@ -54,3 +54,5 @@ SHA256/SHA512: uses a cost factor in form of how many times the hashing loop wil
         <td>1.3613569736481 seconds</td>
     </tr>
 </table>
+
+**BLOWFISH wins.**
