@@ -16,7 +16,7 @@ A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](
 
 2. contact several security experts and get statements on "which hash/salt algorithm should we use ?". 
 
-##Benchmarks##
+##Benchmark: All crypt() hash/salt algorithms##
 
 All of those loops use "rasmuslerdorf" as the password. I'm not sure if it's fair to compare them like this, but we'll see. This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be important, as crypt relies quite much on RAM speed].
 
