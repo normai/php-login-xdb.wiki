@@ -8,4 +8,11 @@ I have asked this on stackoverflow - but as usually - the question has been clos
 
 A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](http://stackoverflow.com/questions/1561174/sha512-vs-blowfish-and-bcrypt), has also been closed due to "not constructive". Seriously, what the hell is wrong with those people ?
 
-...
+##TODO:##
+
+1. make the (excellent) benchmarks, posted by LexLythius in the first stackoverflow link, again, reproduceable and publish the results.
+
+2. contact several security experts and get statements on "which hash/salt algorithm should we use ?". 
+
+A little keynote:
+*As this project gets more attention than i ever thought, there's some kind of responsibility NOT TO DELIVER insecure stuff.*
