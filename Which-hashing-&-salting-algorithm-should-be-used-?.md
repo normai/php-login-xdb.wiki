@@ -15,3 +15,25 @@ A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](
 1. make the (excellent) benchmarks, posted by LexLythius in the first stackoverflow link, again, reproduceable and publish the results.
 
 2. contact several security experts and get statements on "which hash/salt algorithm should we use ?". 
+
+##Benchmarks##
+
+All of those loops use "rasmuslerdorf" as the password.
+
+BLOWFISH: uses a cost factor from 04 to 31 (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter).
+
+SHA256/SHA512: uses a cost factor in form of how many times the hashing loop will be executed. The default number of rounds is 5000, there is a minimum of 1000 and a maximum of 999,999,999.
+
+Runtime for 100 runs with CRYPT_STD_DES, which has a 2 character salt: 0.029006004333496 seconds!
+
+Runtime for 100 runs with CRYPT_EXT_DES, which has a 9 character salt: 0.062263965606689 seconds!
+
+Runtime for 100 runs with CRYPT_MD5, which has a 12 character salt: 0.27028179168701 seconds!
+
+Runtime for 100 runs with CRYPT_BLOWFISH with $2a [before PHP 5.3.7], which has a 22 character salt and standard cost factor of 7: 1.8341250419617 seconds!
+
+Runtime for 100 runs with CRYPT_BLOWFISH with $2y [from PHP 5.3.7], which has a 22 character salt and standard cost factor of 7: 1.8966331481934 seconds!
+
+Runtime for 100 runs with CRYPT_SHA256, which has a 16 character salt and standard cost round factor of 5000: 0.97224402427673 seconds!
+
+Runtime for 100 runs with CRYPT_SHA512, which has a 16 character salt and standard cost round factor of 5000: 1.3613569736481 seconds!
