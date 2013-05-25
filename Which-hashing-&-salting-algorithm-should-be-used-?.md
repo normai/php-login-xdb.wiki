@@ -17,3 +17,34 @@ A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](
 2. contact several security experts and get statements on "which hash/salt algorithm should we use ?". 
 
 ##Benchmarks##
+
+<table>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_STD_DES, which has a 2 character salt</td>
+        <td>0.029006004333496 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_EXT_DES, which has a 9 character salt</td>
+        <td>0.062263965606689 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_MD5, which has a 12 character salt</td>
+        <td>0.27028179168701 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_BLOWFISH with $2a [before PHP 5.3.7], which has a 22 character salt and standard cost factor of 7</td>
+        <td>1.8341250419617 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_BLOWFISH with $2y [from PHP 5.3.7], which has a 22 character salt and standard cost factor of 7</td>
+        <td>1.8966331481934 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_SHA256, which has a 16 character salt and standard cost round factor of 5000</td>
+        <td>0.97224402427673 seconds</td>
+    </tr>
+    <tr>
+        <td>Runtime for 100 runs with CRYPT_SHA512, which has a 16 character salt and standard cost round factor of 5000</td>
+        <td>1.3613569736481 seconds</td>
+    </tr>
+</table>
