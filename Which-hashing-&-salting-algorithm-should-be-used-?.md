@@ -18,7 +18,7 @@ A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](
 
 ##Benchmarks##
 
-All of those loops use "rasmuslerdorf" as the password. I'm not sure if it's fair to compare them like this, but we'll see.
+All of those loops use "rasmuslerdorf" as the password. I'm not sure if it's fair to compare them like this, but we'll see. This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be important, as crypt relies quite much on RAM speed].
 
 BLOWFISH: uses a cost factor from 04 to 31 (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter).
 
