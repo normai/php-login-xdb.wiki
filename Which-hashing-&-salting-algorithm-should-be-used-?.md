@@ -18,6 +18,12 @@ A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](
 
 ##Benchmarks##
 
+All of those loops use "rasmuslerdorf" as the password. I'm not sure if it's fair to compare them like this, but we'll see.
+
+BLOWFISH: uses a cost factor from 04 to 31 (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter).
+
+SHA256/SHA512: uses a cost factor in form of how many times the hashing loop will be executed. The default number of rounds is 5000, there is a minimum of 1000 and a maximum of 999,999,999.
+
 <table>
     <tr>
         <td>Runtime for 100 runs with CRYPT_STD_DES, which has a 2 character salt</td>
