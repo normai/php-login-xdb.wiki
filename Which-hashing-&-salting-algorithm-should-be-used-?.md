@@ -55,4 +55,4 @@ SHA256/SHA512: uses a cost factor in form of how many times the hashing loop wil
     </tr>
 </table>
 
-**BLOWFISH wins.**
+**BLOWFISH wins (because it's the slowest). As this is just a comparison with the given standard parameters, this benchmark might be not accurate or even totally wrong.**
