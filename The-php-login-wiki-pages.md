@@ -1,0 +1,1 @@
+# "Which hashing & salting algorithm should be used ?":https://github.com/panique/php-login/wiki/Which-hashing-&-salting-algorithm-should-be-used-%3F
