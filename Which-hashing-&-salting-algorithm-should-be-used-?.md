@@ -56,3 +56,30 @@ SHA256/SHA512: uses a cost factor in form of how many times the hashing loop wil
 </table>
 
 **BLOWFISH wins (because it's the slowest). As this is just a comparison with the given standard parameters, this benchmark might be not accurate or even totally wrong.**
+
+##Benchmark: BLOWFISH with different cost factors##
+
+Not really a benchmark, but a little guide on how the cost factor in blowfish performs. Blowfish uses a cost factor from 04 to 31 (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter), that will slow down the calculation (which is good) to keep the hashing secure for upcoming generations of much stronger server/cracker hardware.
+
+<table>
+  <tr>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 04** (minimum possible)</td>
+    <td>0.03049111366272 seconds</td>
+  </tr>
+  <tr>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 10**</td>
+    <td>1.4444839954376 seconds</td>
+  </tr>
+  <tr>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 11**</td>
+    <td>2.3012299537659 seconds</td>
+  </tr>
+  <tr>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 12**</td>
+    <td>5.7425429821014 seconds</td>
+  </tr>
+  <tr>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 13**</td>
+    <td>7.3200581073761 seconds</td>
+  </tr>
+</table>
