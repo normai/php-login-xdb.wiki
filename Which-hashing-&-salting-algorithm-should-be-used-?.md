@@ -59,7 +59,9 @@ SHA256/SHA512: uses a cost factor in form of how many times the hashing loop wil
 
 ##Benchmark: BLOWFISH with different cost factors##
 
-Not really a benchmark, but a little guide on how the cost factor in blowfish performs. Blowfish uses a cost factor from 04 to 31 (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter), that will slow down the calculation (which is good) to keep the hashing secure for upcoming generations of much stronger server/cracker hardware.
+Not really a benchmark, but a little guide on how the cost factor in blowfish performs. **Blowfish uses a cost factor from 04 to 31** (the two digit cost parameter is the base-2 logarithm of the iteration count for the underlying Blowfish-based hashing algorithmeter), that will slow down the calculation (which is good) to keep the hashing secure for upcoming generations of much stronger server/cracker hardware.
+
+This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be important, as crypt relies quite much on RAM speed].
 
 <table>
   <tr>
