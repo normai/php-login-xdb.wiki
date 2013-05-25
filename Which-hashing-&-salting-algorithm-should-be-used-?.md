@@ -63,23 +63,23 @@ Not really a benchmark, but a little guide on how the cost factor in blowfish pe
 
 <table>
   <tr>
-    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 04** (minimum possible)</td>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and cost factor of 04 (minimum possible)</td>
     <td>0.03049111366272 seconds</td>
   </tr>
   <tr>
-    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 10**</td>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and cost factor of 10</td>
     <td>1.4444839954376 seconds</td>
   </tr>
   <tr>
-    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 11**</td>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and cost factor of 11</td>
     <td>2.3012299537659 seconds</td>
   </tr>
   <tr>
-    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and **cost factor of 12**</td>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and cost factor of 12</td>
     <td>5.7425429821014 seconds</td>
   </tr>
   <tr>
-    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and <span style="font-weigth:bold;">cost factor of 13</span></td>
+    <td>Runtime for 10 runs with CRYPT_BLOWFISH (which has a 22 character salt) and cost factor of 13</td>
     <td>7.3200581073761 seconds</td>
   </tr>
 </table>
