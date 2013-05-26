@@ -86,10 +86,54 @@ This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be imp
   </tr>
 </table>
 
+##Trying to max out the cost factors of BLOWFISH and SHA512##
+
+First: We are testing ONE run of the crypt() function with the given cost factor here. This benchmark simply wants to show the relations between the different cost factors. On a real server you will have quite different numbers, and a professional hacker will use high-end GPU powered equipment that will be much much faster.
+
+PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (1000 to 999,999,999) in SHA512. The official PHP 5.5 password functions use BLOWFISH and a cost factor of 10 as standard.
+
+<table>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+
 ##Conclusions (so far)##
 
 1. BLOWFISH seems to be the slowest alorithm (but those benchmarks may not be accurate, as cracking relies on RAM speed, CPUs, GPUs, GPU architecture, setups of clever cracking algorithm sharing etc).
 
 2. BLOWFISH is the one preferred by the guys that build the official PHP 5.5. password functions.
 
-3. According to the Benchmark #3 [will upload this in a few minutes] BLOWFISH's cost factor can be stretched much much more than SHA512's.
+3. [to clarify] According to the Benchmark #3 BLOWFISH's cost factor can be stretched much much more than SHA512's.
