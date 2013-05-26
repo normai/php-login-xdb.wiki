@@ -143,3 +143,5 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
 2. BLOWFISH is the one preferred by the guys that build the official PHP 5.5. password functions.
 
 3. According to the max-out-benchmark BLOWFISH's cost factor can be stretched much more than SHA512's.
+
+4. BLOWFISH is the only algorithm supported by the PHP password compatibility library so far.
