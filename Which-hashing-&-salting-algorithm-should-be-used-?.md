@@ -128,11 +128,11 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
   </tr>
   <tr>
     <td>Runtime for 1 run with CRYPT_BLOWFISH with $2y [from PHP 5.3.7], which has a 22 character salt and cost factor of 25 (min 4, max 31)</td>
-    <td></td>
+    <td>2984.5868999958 seconds</td>
   </tr>
   <tr>
     <td>Runtime for 1 run with CRYPT_BLOWFISH with $2y [from PHP 5.3.7], which has a 22 character salt and cost factor of 31 (maxed out)</td>
-    <td>(theoretically) XXX.XXX seconds</td>
+    <td>(theoretically) ???.??? seconds</td>
   </tr>
 </table>
 
