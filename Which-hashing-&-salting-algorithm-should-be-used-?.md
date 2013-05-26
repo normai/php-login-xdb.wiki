@@ -88,6 +88,8 @@ This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be imp
 
 ##Conclusions (so far)##
 
-# 1. BLOWFISH seems to be the slowest alorithm (but those benchmarks may not be accurate, as cracking relies on RAM speed, CPUs, GPUs, GPU architecture, setups of clever cracking algorithm sharing etc)
+1. BLOWFISH seems to be the slowest alorithm (but those benchmarks may not be accurate, as cracking relies on RAM speed, CPUs, GPUs, GPU architecture, setups of clever cracking algorithm sharing etc).
 
-# 2. 
+2. BLOWFISH is the one preferred by the guys that build the official PHP 5.5. password functions.
+
+3. According to the Benchmark #3 [will upload this in a few minutes] BLOWFISH's cost factor can be stretched much much more than SHA512's.
