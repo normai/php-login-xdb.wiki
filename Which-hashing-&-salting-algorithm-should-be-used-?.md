@@ -92,6 +92,7 @@ First: We are testing ONE run of the crypt() function with the given cost factor
 
 PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (1000 to 999,999,999) in SHA512. The official PHP 5.5 password functions use BLOWFISH and a cost factor of 10 as standard.
 
+####SHA512####
 <table>
   <tr>
     <td>Runtime for 1 run with CRYPT_SHA512, which has a 16 character salt and cost round factor of 999.999</td>
@@ -111,6 +112,7 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
   </tr>
 </table>
 
+####BLOWFISH####
 <table>
   <tr>
     <td>Runtime for 1 run with CRYPT_BLOWFISH with $2y [from PHP 5.3.7], which has a 22 character salt and cost factor of 10 (min 4, max 31)</td>
