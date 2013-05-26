@@ -88,7 +88,7 @@ This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be imp
 
 ##Trying to max out the cost factors of BLOWFISH and SHA512##
 
-First: We are testing ONE run of the crypt() function with the given cost factor here. This benchmark simply wants to show the relations between the different cost factors. On a real server you will have quite different numbers, and a professional hacker will use high-end GPU powered equipment that will be much much faster.
+First: We are testing ONE run of the crypt() function with the given cost factor here. This test simply wants to show the relations between the different cost factors. On a real server you will have quite different numbers, and a professional hacker will use high-end GPU powered equipment that will be much much faster.
 
 PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (1000 to 999,999,999) in SHA512. The official PHP 5.5 password functions use BLOWFISH and a cost factor of 10 as standard.
 
