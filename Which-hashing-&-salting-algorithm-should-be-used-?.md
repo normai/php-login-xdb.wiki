@@ -94,20 +94,20 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
 
 <table>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Runtime for 1 run with CRYPT_SHA512, which has a 16 character salt and cost round factor of 999.999</td>
+    <td>3.2299280166626 seconds</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Runtime for 1 run with CRYPT_SHA512, which has a 16 character salt and cost round factor of 9.999.999</td>
+    <td>20.304142951965 seconds</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Runtime for 1 run with CRYPT_SHA512, which has a 16 character salt and cost round factor of 99.999.999</td>
+    <td>206.54775309563 seconds</td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
+    <td>Runtime for 1 run with CRYPT_SHA512, which has a 16 character salt and cost round factor of 999.999.999 (maxed out)</td>
+    <td>2119.8040719032 seconds</td>
   </tr>
 </table>
 
