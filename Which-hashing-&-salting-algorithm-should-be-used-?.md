@@ -85,3 +85,9 @@ This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be imp
     <td>7.3200581073761 seconds</td>
   </tr>
 </table>
+
+##Conclusions (so far)##
+
+# 1. BLOWFISH seems to be the slowest alorithm (but those benchmarks may not be accurate, as cracking relies on RAM speed, CPUs, GPUs, GPU architecture, setups of clever cracking algorithm sharing etc)
+
+# 2. 
