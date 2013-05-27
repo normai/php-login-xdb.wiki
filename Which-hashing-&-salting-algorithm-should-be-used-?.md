@@ -6,7 +6,7 @@ A little keynote: *As this project gets more attention than i ever thought, ther
 
 According to the [PHP's crypt() doc page](http://php.net/manual/en/function.crypt.php) CRYPT_BLOWFISH uses 22 char salt and generates a 60 char hash, and CRYPT_SHA512 uses a 16 char salt and generates a 118 char hash. Both algorithms have changeable cost factors (that allow to change to "intensity" of the hashing/salting function, useful when technology becomes stronger and servers/crackers have more power), so at first view, SHA512 looks stronger (because longer).
 
-I have asked this on stackoverflow - but as usually - the question has been closed, because of "off topic". Yeah, sure. [link](http://stackoverflow.com/questions/16726347/official-statement-on-php-net-crypt-blowfish-is-strongest-hash-algorithm-wh)
+I have asked this on stackoverflow - but as usually - the question has been closed, because of "off topic". Yeah, sure. [link](http://stackoverflow.com/questions/16726347/official-statement-on-php-net-crypt-blowfish-is-strongest-hash-algorithm-wh). A reopening of the same question on stackoverflow's partner site security.stackexchange.com can be found [here](http://security.stackexchange.com/questions/36471/official-statement-on-php-net-crypt-blowfish-is-strongest-hash-algorithm-wh#36476).
 
 A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](http://stackoverflow.com/questions/1561174/sha512-vs-blowfish-and-bcrypt), has also been closed due to "not constructive". Seriously, what the hell is wrong with those people ?
 
