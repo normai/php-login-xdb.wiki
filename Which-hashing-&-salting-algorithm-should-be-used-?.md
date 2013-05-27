@@ -140,8 +140,9 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
 
 1. Maybe we should clarify the term "bcrypt", as it's often used in threads and always described in a very strange way. From my understanding, what we are doing there, is bcrypt. A cost factor variable hashing and salting, with the possibility to rehash.
 
-2. Also interesting: **PBKDF2**, but a total killer anti-argument is this: The official PHP documentation clearly says: Don't use, use crypt() and BLOWFISH instead: *The PBKDF2 method can be used for hashing passwords for storage (it is NIST approved for that use). However, it should be noted that CRYPT_BLOWFISH is better suited for password storage and should be used instead via crypt().* [found here](http://www.php.net/hash-pbkdf2)
+2. Also interesting: **PBKDF2**, but a total killer anti-argument is this: The official PHP documentation clearly says: Don't use this, use crypt() and BLOWFISH instead: *The PBKDF2 method can be used for hashing passwords for storage (it is NIST approved for that use). However, it should be noted that CRYPT_BLOWFISH is better suited for password storage and should be used instead via crypt().* [found here](http://www.php.net/hash-pbkdf2)
 
+3. All other techniques, like *scrypt*, are soooo small, experimental, unmaintained and usually just available in non-mass-tested libraries. All of them are probably quite good [i don't have the knowledge to judge this in any way], but usually very small, made/hosted by one (!) developer and of course there's no documentation, guideline etc.! 
 
 
 ##Conclusions (so far)##
