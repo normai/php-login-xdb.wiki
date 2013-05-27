@@ -1,0 +1,3 @@
+This script will use the PHP 5.5 password hashing functions, that will come with the new PHP 5.5! To make PHP 5.3 and 5.4 being able to also use those functions, the creators of exactly those have written a simple one-file library, that emulates those functions in PHP 5.3 / 5.4. If you want to know more, please look [here](https://github.com/panique/php-login/issues/58).
+
+As those functions are VERY new (PHP 5.5 is not even released when i write these lines), they are not documented very well on the web. To make clear what happens here and what exactly they do, want and return, please have a look on this little piece of code: https://gist.github.com/panique/5658534
