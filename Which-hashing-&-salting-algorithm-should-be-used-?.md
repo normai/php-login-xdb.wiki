@@ -136,6 +136,14 @@ PHP's manual uses 7 (of 4 to 31) as the standard cost factor in BLOWFISH, 5000 (
   </tr>
 </table>
 
+##Other hash/salt techniques, stuff for future investigation
+
+1. Maybe we should clarify the term "bcrypt", as it's often used in threads and always described in a very strange way. From my understanding, what we are doing there, is bcrypt. A cost factor variable hashing and salting, with the possibility to rehash.
+
+2. Also interesting: **PBKDF2**, but a total killer anti-argument is this: The official PHP documentation clearly says: Don't use, use crypt() and BLOWFISH instead: *The PBKDF2 method can be used for hashing passwords for storage (it is NIST approved for that use). However, it should be noted that CRYPT_BLOWFISH is better suited for password storage and should be used instead via crypt().* [found here](php.net/hash-pbkdf2)
+
+
+
 ##Conclusions (so far)##
 
 1. BLOWFISH seems to be the slowest alorithm (but those benchmarks may not be accurate, as cracking relies on RAM speed, CPUs, GPUs, GPU architecture, setups of clever cracking algorithm sharing etc).
