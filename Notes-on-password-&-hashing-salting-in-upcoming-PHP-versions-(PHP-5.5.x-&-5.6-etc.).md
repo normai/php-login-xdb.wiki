@@ -1,6 +1,6 @@
 [put relevant stuff here, this might be interesting]
 
-##Note #1
+####Note #1
 From this question of stackoverflow: http://stackoverflow.com/q/17225629/1114320, the answer is actually from Anthony Ferrara, who has build the PHP 5.5 hashing function and the compatibility lib.
 
 > **Note:** Updates to supported algorithms by this function (or changes to the default one) must follow the follwoing rules:
