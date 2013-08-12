@@ -10,12 +10,6 @@ I have asked this on stackoverflow - but as usually - the question has been clos
 
 A similar question, with 90+ upvotes and answers with nearly 150 upvotes [here](http://stackoverflow.com/q/1561174/1114320), has also been closed due to "not constructive". Seriously, what the hell is wrong with those people ?
 
-##TODO:##
-
-1. make the (excellent) benchmarks, posted by LexLythius in the first stackoverflow link, again, reproduceable and publish the results.
-
-2. contact several security experts and get statements on "which hash/salt algorithm should we use ?". 
-
 ##Benchmark: All crypt() hash/salt algorithms##
 
 All of those loops use "rasmuslerdorf" as the password. I'm not sure if it's fair to compare them like this, but we'll see. This benchmark has been made on a i3 2120 CPU with 8GB of 1066 RAM [might be important, as crypt relies quite much on RAM speed].
