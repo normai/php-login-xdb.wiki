@@ -1,11 +1,10 @@
 Welcome to the php-login-xdb wiki!
 
 This Wiki is a place to dump articles. It can be used
-alternatively to the Issues. It is just a humble experiment.
+alternatively to the Issues. It is just a quick experiment.
+Here the proposal for a chapter structure :
 
-Here a quick chapter structure :
-
-- About Firebird
+- [About Firebird](./AboutFirebird)
 
 - About MariaDB
 
