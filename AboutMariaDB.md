@@ -1,3 +1,5 @@
+[Home](.)
+
 # About MariaDB
 
 MariaDB is a fork from MySQL.
