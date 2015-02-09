@@ -16,7 +16,7 @@ You are invited to fill and fintune below sceleton.
 
 (2) Recipe 'Access Firebird from PHP'
 
-(2.1) Switch on extension php_pdo_firebird.dll in the php.ini file.
+(2.1) Switch on extension `php_pdo_firebird.dll` in the `php.ini` file.
 
 (2.2) Since the Firebird PDO driver is delivered with PHP by default, good luck, no install of anything is needed. This may be worth to be noted.
 
