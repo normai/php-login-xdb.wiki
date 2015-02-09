@@ -4,6 +4,8 @@
 
 Firebird is not covered by PhpDbSwitch so far. Here a starting point for the receipe.
 
+You are invited to fill and fintune below sceleton.
+
 (1) Receipe 'Run Firebird server'.
 
 (1.1) Firebird is available from http://www.firebirdsql.org/en/firebird-2-1-4. The download options are a bit confusing ...
