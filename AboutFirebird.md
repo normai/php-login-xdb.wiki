@@ -12,7 +12,7 @@ You are invited to fill and fintune below sceleton.
 
 (1.2) Install the downloaded Firebird on Windows. ...
 
-(1.2) Configure Firebird, e.g. Port
+(1.2) Configure Firebird, e.g. Port, ...
 
 (2) Recipe 'Access Firebird from PHP'
 
