@@ -2,4 +2,6 @@
 
 # About PostgreSQL
 
-There is nothing special about PostgreSQL ...
+There seems nothing special about PostgreSQL.
+
+Nice database.
