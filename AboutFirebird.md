@@ -2,7 +2,7 @@
 
 # About Firebird
 
-Firebird is not covered by PhpDbSwitch so far. Here just first possible steps how to cover Firebird. Two thirdparty products are involved. Here the two receipes.
+Firebird is not covered by PhpDbSwitch so far. Here a starting point for the receipe.
 
 (1) Receipe 'Run Firebird server'.
 
