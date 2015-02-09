@@ -22,4 +22,4 @@ You are invited to fill and fintune below sceleton.
 
 (2.3) Nevertheless might exist alternative drivers available at other places.
 
-(2.4) The Firebird SQL language seem to be plain SQL statements, not special. So the SQL statements should go largely fine.
+(2.4) The Firebird SQL language is hopefully plain, not special. So the SQL statements should go largely fine.
