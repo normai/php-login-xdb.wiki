@@ -1,6 +1,6 @@
 [Home](.)
 
-About SQLite
+# About SQLite
 
 (1) SQLite deserves special considerations.
 
