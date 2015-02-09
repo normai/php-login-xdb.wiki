@@ -1,4 +1,4 @@
-[Home](./..)
+[Home](.)
 
 MySQL is the reference database for php-login/huge anyway.
 
